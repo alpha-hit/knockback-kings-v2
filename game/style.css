@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: linear-gradient(180deg, #38bdf8, #bae6fd 55%, #fef9c3);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; padding: 14px;
+}
+main { width: min(980px, 100%); }
+canvas {
+  width: 100%; height: auto; display: block; border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(2, 32, 71, .35); cursor: pointer;
+  touch-action: manipulation; background: #7dd3fc;
+}
+.foot {
+  margin: 12px 4px 0; color: #0c2d48; font-size: 15px; line-height: 1.55;
+  background: rgba(255,255,255,.72); border-radius: 12px; padding: 10px 14px;
+}
+#autotest-result { white-space: pre-wrap; font-family: monospace; padding: 12px; }
